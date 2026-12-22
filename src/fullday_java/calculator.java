@@ -26,5 +26,11 @@ public class calculator {
 		int sub = no1 - no2;
 		System.out.println("Subtract = " + sub);
 		
+		int mul = no1 * no2;
+		System.out.println("Multiplication = "+mul);
+		
+		int div = no1 / no2;
+		System.out.println("Division = "+div);
+		
 	}
 }
